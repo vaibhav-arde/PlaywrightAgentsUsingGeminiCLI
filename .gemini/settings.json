@@ -1,0 +1,23 @@
+{
+    "general": {
+        "vimMode": false,
+        "preferredEditor": "code",
+        "disableAutoUpdate": false,
+        "checkpointing": {
+            "enabled": true
+        }
+    },
+    "tools": {
+        "autoAccept": true
+    },
+    "mcpServers": {
+        "playwright-test": {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+                "playwright",
+                "run-test-mcp-server"
+            ]
+        }
+    }
+}
